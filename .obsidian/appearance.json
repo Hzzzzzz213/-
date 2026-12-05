@@ -2,7 +2,10 @@
   "accentColor": "",
   "cssTheme": "",
   "theme": "moonstone",
-  "enabledCssSnippets": [],
+  "enabledCssSnippets": [
+    "wide-line"
+  ],
   "showRibbon": true,
-  "baseFontSizeAction": true
+  "baseFontSizeAction": true,
+  "monospaceFontFamily": ""
 }

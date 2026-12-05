@@ -10,5 +10,6 @@
   "autoConvertHtml": true,
   "foldHeading": true,
   "strictLineBreaks": false,
-  "showInlineTitle": true
+  "showInlineTitle": true,
+  "showLineNumber": false
 }
