@@ -63,16 +63,16 @@
 
 表格
 
-|宏缩写|英文缩写含义|
-|---|---|
-|IN|Input 输入|
-|PU|Pull‑Up 上拉|
-|PD|Pull‑Down 下拉|
-|AIN|Analog Input 模拟输入|
-|Out|Output 输出|
-|OD|Open‑Drain 开漏|
-|PP|Push‑Pull 推挽|
-|AF|Alternate Function 复用功能|
+| 宏缩写 | 英文缩写含义                  |
+| --- | ----------------------- |
+| IN  | Input 输入                |
+| PU  | Pull‑Up 上拉              |
+| PD  | Pull‑Down 下拉            |
+| AIN | Analog Input 模拟输入       |
+| Out | Output 输出               |
+| OD  | Open‑Drain 开漏           |
+| PP  | Push‑Pull 推挽            |
+| AF  | Alternate Function 复用功能 |
 
 ### 补充记忆
 
