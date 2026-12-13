@@ -40,7 +40,7 @@ RB8奇偶校验位
 •支持同步模式、硬件流控制、DMA、智能卡、IrDA、LIN
 
 
-•STM32F103C8T6 USART资源： USART1、 USART2、 USART3 
+•STM32F103C8T6 USART资源： USART1、 USART2、 USART3                                     
 
 ![[USART-5.png]]
 TX与发送移位寄存器连接
