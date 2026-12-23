@@ -29,7 +29,7 @@ c
 
 运行
 
-```
+```c
 // APB2总线下，操作AFIO寄存器前必须打开
 RCC_APB2PeriphClockCmd(RCC_APB2Periph_AFIO, ENABLE);
 ```
@@ -40,7 +40,7 @@ c
 
 运行
 
-```
+```c
 RCC_APB2PeriphClockCmd(RCC_APB2Periph_AFIO, ENABLE);
 RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOB|RCC_APB2Periph_USART1, ENABLE);
 
